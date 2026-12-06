@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calendrier de l'Avent des jeux</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <header>
+    <h1>Calendrier de l'Avent</h1>
+    <p class="subtitle">Une case par jour, un jeu derrière chaque case 🎁</p>
+    <p id="today" class="date-info"></p>
+  </header>
+
+  <main id="calendar" class="calendar" aria-label="Cases du calendrier"></main>
+
+  <footer>
+    <p>Les cases s'ouvrent le jour correspondant de décembre. Une case ouverte le reste !</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="games.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
