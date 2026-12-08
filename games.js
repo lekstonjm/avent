@@ -27,7 +27,7 @@ window.ADVENT_GAMES = {
   11: { title: "Finger Dance", url: "https://lekstonjm.github.io/finger-dance/", emoji: "💃" },
   12: { title: "Attrape les cadeaux", url: "games/jour-01/", emoji: "🎁" },
   13: { title: "Night & Day", url: "https://lekstonjm.github.io/night-day/", emoji: "🌓" },
-  14: { title: "Elements", url: "https://lekstonjm.github.io/elements/", emoji: "🔥" },
+  14: { title: "Les Éléments d'Euclide", url: "https://lekstonjm.github.io/elements/", emoji: "📐" },
   15: { title: "Galaxy", url: "https://lekstonjm.github.io/galaxy/", emoji: "🌌" },
   16: { title: "Boom Tchack", url: "https://lekstonjm.github.io/boom-tchack/", emoji: "🥁" },
   17: { title: "", url: "", emoji: "🍫" },
