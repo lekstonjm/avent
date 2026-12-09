@@ -4,7 +4,7 @@
  * Pour chaque jour (1 à 24), indique le jeu caché derrière la case :
  *   - title : le nom affiché quand la case est ouverte
  *   - url   : l'adresse du jeu. Deux possibilités :
- *       • un dossier de ce dépôt, ex. "games/jour-01/"
+ *       • un dossier de ce dépôt, ex. "games/jour-12/"
  *       • n'importe quel jeu publié sur GitHub Pages,
  *         ex. "https://mon-pseudo.github.io/mon-jeu/"
  *   - emoji : (optionnel) l'illustration affichée dans la case ouverte
@@ -25,7 +25,7 @@ window.ADVENT_GAMES = {
   9:  { title: "Les abeilles", url: "https://lekstonjm.github.io/les-abeilles/", emoji: "🐝" },
   10: { title: "Unicorn", url: "https://lekstonjm.github.io/unicorn/", emoji: "🦄" },
   11: { title: "Finger Dance", url: "https://lekstonjm.github.io/finger-dance/", emoji: "💃" },
-  12: { title: "Attrape les cadeaux", url: "games/jour-01/", emoji: "🎁" },
+  12: { title: "", url: "", emoji: "🎁" },
   13: { title: "Night & Day", url: "https://lekstonjm.github.io/night-day/", emoji: "🌓" },
   14: { title: "Les Éléments d'Euclide", url: "https://lekstonjm.github.io/elements/", emoji: "📐" },
   15: { title: "Galaxy", url: "https://lekstonjm.github.io/galaxy/", emoji: "🌌" },

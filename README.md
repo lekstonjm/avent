@@ -20,7 +20,6 @@ Tout se règle dans [`games.js`](games.js) :
 - un jeu publié ailleurs sur GitHub Pages (ex. `https://pseudo.github.io/mon-jeu/`).
 
 Changer `ADVENT_YEAR` dans `games.js` pour une autre année.
-Un exemple de jeu est fourni : [`games/jour-01/`](games/jour-01/).
 
 ## Publier sur GitHub Pages
 
