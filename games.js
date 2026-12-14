@@ -34,7 +34,7 @@ window.ADVENT_GAMES = {
   18: { title: "Visceral", url: "https://lekstonjm.github.io/visceral/", emoji: "🫀" },
   19: { title: "Van Gogh", url: "https://lekstonjm.github.io/vangogh/", emoji: "🎨" },
   20: { title: "Sophisme CCG", url: "https://lekstonjm.github.io/sophisme-ccg/", emoji: "🃏" },
-  21: { title: "La Horde", url: "https://lekstonjm.github.io/la-horde/", emoji: "⚔️" },
+  21: { title: "La Horde", url: "https://lekstonjm.github.io/la-horde/", emoji: "🧟" },
   22: { title: "Drive", url: "https://lekstonjm.github.io/drive/", emoji: "🚗" },
   23: { title: "", url: "", emoji: "🎠" },
   24: { title: "", url: "", emoji: "✨" },
