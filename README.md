@@ -34,3 +34,11 @@ python3 -m http.server
 Paramètres d'URL utiles :
 - `?date=2026-12-24` : simule une date (pour tester le déblocage) ;
 - `?reset` : referme toutes les cases.
+
+## Installer sur un téléphone
+
+Le calendrier est une PWA (manifeste + service worker) :
+- **Android (Chrome)** : menu ⋮ → *Installer l'application* (ou *Ajouter à l'écran d'accueil*) ;
+- **iPhone (Safari)** : bouton Partager → *Sur l'écran d'accueil*.
+
+Après une modification des fichiers du calendrier, incrémenter `CACHE` dans `sw.js` permet de vider l'ancien cache.
